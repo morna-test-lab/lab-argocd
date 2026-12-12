@@ -16,5 +16,5 @@ spec:
     spec:
       containers:
         - name: app
-          image: morna-lab/app:d1f19bb3347f307e52e403a10289ae1e611d7c7c
+          image: morna-lab/app:e887158
           imagePullPolicy: IfNotPresent
