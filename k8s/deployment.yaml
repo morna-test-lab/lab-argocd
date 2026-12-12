@@ -1,0 +1,21 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: lab-argocd
+  labels:
+    app: lab-argocd
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: lab-argocd
+  template:
+    metadata:
+      labels:
+        app: lab-argocd
+      annotations:
+        lab/revision-note: "1"
+    spec:
+      containers:
+        - name: app
+          image: registry.k8s.io/pause:3.10
