@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: lab-bad
+  namespace: does-not-exist
+data:
+  note: "this sync fails on purpose"
