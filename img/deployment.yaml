@@ -1,0 +1,20 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: lab-img
+  labels:
+    app: lab-img
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: lab-img
+  template:
+    metadata:
+      labels:
+        app: lab-img
+    spec:
+      containers:
+        - name: app
+          image: morna-lab/app:ebf7195b834537169dea350292663c5e1eaed421
+          imagePullPolicy: IfNotPresent
