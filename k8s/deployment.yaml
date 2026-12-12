@@ -14,7 +14,7 @@ spec:
       labels:
         app: lab-argocd
       annotations:
-        lab/revision-note: "3"
+        lab/revision-note: "4"
     spec:
       containers:
         - name: app
