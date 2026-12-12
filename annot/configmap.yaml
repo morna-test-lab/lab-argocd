@@ -3,4 +3,4 @@ kind: ConfigMap
 metadata:
   name: lab-annot
 data:
-  note: "1"
+  note: "2"
